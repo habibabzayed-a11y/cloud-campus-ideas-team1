@@ -1,2 +1,10 @@
-# cloud-campus-ideas-team1
-Cloud course file space idea for campus collaboration
+# Cloud Course File Space
+
+## Problem Statement
+Students often struggle to find lecture slides, section materials, and course notes when files are scattered across chat groups or lost over time. Additionally, instructors and course coordinators frequently have to re-share the same files multiple times.
+
+## Proposed Idea
+- Create a unified cloud-based space organized by course name and academic year.
+- Upload lecture slides, lab sheets, and summaries in clear, searchable formats.
+- Update file versions in one central place to avoid duplicate or outdated copies.
+- Provide fast, organized access for students anytime and from any device.
