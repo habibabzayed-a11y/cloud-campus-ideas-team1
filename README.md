@@ -8,3 +8,8 @@ Students often struggle to find lecture slides, section materials, and course no
 - Upload lecture slides, lab sheets, and summaries in clear, searchable formats.
 - Update file versions in one central place to avoid duplicate or outdated copies.
 - Provide fast, organized access for students anytime and from any device.
+
+## Expected Benefits
+- Students find every course material in one place instead of searching across chat groups.
+- Materials stay current, so nobody studies from an outdated copy.
+- Instructors upload once and reach the whole class, saving repeated re-sending.
